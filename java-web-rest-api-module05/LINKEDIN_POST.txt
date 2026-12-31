@@ -1,0 +1,17 @@
+Completed my Module 05 learning task: Java Web & REST API Development!
+
+I built a User Management REST API using Java and Spring Boot. The project covers:
+• RESTful HTTP methods and endpoint routing
+• Spring MVC architecture (Controller, Service, Repository)
+• JSON request and response processing
+• JPA/Hibernate database integration with H2
+• Input validation and centralized exception handling
+• CRUD operations tested with Postman
+
+This hands-on task helped me understand how backend applications are structured and how APIs communicate with clients.
+
+Tools & Technologies: Java 17, Spring Boot, Spring Web, Spring Data JPA, Hibernate, H2 Database, Maven, and Postman.
+
+Project repository: [Add your GitHub repository link]
+
+#Java #SpringBoot #RESTAPI #BackendDevelopment #JPA #Hibernate #Postman #LearningByDoing
